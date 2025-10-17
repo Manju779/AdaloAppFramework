@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-17T16:14:47 IST" name="Suite" finished-at="2025-10-17T16:21:37 IST" duration-ms="410086">
+    <groups>
+      <group name="SystemTest">
+        <method signature="AppCreateAndDeleteTest.createAndDeleteAppTest()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" name="createAndDeleteAppTest" class="com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest"/>
+        <method signature="AppDataBaseTest.downloadRecordsTest()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" name="downloadRecordsTest" class="com.adalo.app.appdatabasetest.AppDataBaseTest"/>
+        <method signature="LeftBarTest.addTeamMemberTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" name="addTeamMemberTest" class="com.adalo.app.leftandtopbartest.LeftBarTest"/>
+      </group> <!-- SystemTest -->
+      <group name="IntegrationTest">
+        <method signature="AppCreateAndDeleteTest.deleteAppNTest()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" name="deleteAppNTest" class="com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest"/>
+        <method signature="AppDataBaseTest.addNewCollectionTest()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" name="addNewCollectionTest" class="com.adalo.app.appdatabasetest.AppDataBaseTest"/>
+        <method signature="TopBarTest.updateTeamNameTest()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" name="updateTeamNameTest" class="com.adalo.app.leftandtopbartest.TopBarTest"/>
+      </group> <!-- IntegrationTest -->
+      <group name="smokeTest">
+        <method signature="LeftBarTest.clickonAddPanelTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" name="clickonAddPanelTest" class="com.adalo.app.leftandtopbartest.LeftBarTest"/>
+        <method signature="LeftBarTest.clickonXRayTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" name="clickonXRayTest" class="com.adalo.app.leftandtopbartest.LeftBarTest"/>
+        <method signature="TopBarTest.shareYourAppTest()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" name="shareYourAppTest" class="com.adalo.app.leftandtopbartest.TopBarTest"/>
+      </group> <!-- smokeTest -->
+    </groups>
+    <test started-at="2025-10-17T16:14:47 IST" name="Test" finished-at="2025-10-17T16:21:37 IST" duration-ms="410086">
+      <class name="com.adalo.app.leftandtopbartest.TopBarTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:18:42 IST" name="configBC" finished-at="2025-10-17T16:18:43 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:18:43 IST" name="configBM" finished-at="2025-10-17T16:19:07 IST" duration-ms="24199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="shareYourAppTest()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:07 IST" name="shareYourAppTest" finished-at="2025-10-17T16:19:18 IST" duration-ms="10723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shareYourAppTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:18 IST" name="configAM" finished-at="2025-10-17T16:19:18 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:18 IST" name="configBM" finished-at="2025-10-17T16:19:39 IST" duration-ms="21336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="updateTeamNameTest()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:39 IST" name="updateTeamNameTest" finished-at="2025-10-17T16:19:44 IST" duration-ms="4918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateTeamNameTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:44 IST" name="configAM" finished-at="2025-10-17T16:19:44 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.adalo.app.leftandtopbartest.TopBarTest@7770f470]" started-at="2025-10-17T16:19:44 IST" name="configAC" finished-at="2025-10-17T16:19:45 IST" duration-ms="412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.adalo.app.leftandtopbartest.TopBarTest -->
+      <class name="com.adalo.app.leftandtopbartest.LeftBarTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:16:54 IST" name="configBC" finished-at="2025-10-17T16:16:56 IST" duration-ms="1713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:16:56 IST" name="configBM" finished-at="2025-10-17T16:17:29 IST" duration-ms="32473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addTeamMemberTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:17:29 IST" name="addTeamMemberTest" finished-at="2025-10-17T16:17:35 IST" duration-ms="6830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addTeamMemberTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:17:35 IST" name="configAM" finished-at="2025-10-17T16:17:36 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:17:36 IST" name="configBM" finished-at="2025-10-17T16:18:05 IST" duration-ms="29458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="clickonAddPanelTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:05 IST" name="clickonAddPanelTest" finished-at="2025-10-17T16:18:09 IST" duration-ms="3592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonAddPanelTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:09 IST" name="configAM" finished-at="2025-10-17T16:18:09 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:09 IST" name="configBM" finished-at="2025-10-17T16:18:38 IST" duration-ms="29513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="clickonXRayTest()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:38 IST" name="clickonXRayTest" finished-at="2025-10-17T16:18:41 IST" duration-ms="2401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonXRayTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:41 IST" name="configAM" finished-at="2025-10-17T16:18:41 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.adalo.app.leftandtopbartest.LeftBarTest@d35dea7]" started-at="2025-10-17T16:18:41 IST" name="configAC" finished-at="2025-10-17T16:18:42 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.adalo.app.leftandtopbartest.LeftBarTest -->
+      <class name="com.adalo.app.appdatabasetest.AppDataBaseTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:19:45 IST" name="configBC" finished-at="2025-10-17T16:19:46 IST" duration-ms="821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:19:46 IST" name="configBM" finished-at="2025-10-17T16:20:10 IST" duration-ms="24449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="addNewCollectionTest()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:20:10 IST" name="addNewCollectionTest" finished-at="2025-10-17T16:20:24 IST" duration-ms="13754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewCollectionTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:20:24 IST" name="configAM" finished-at="2025-10-17T16:20:24 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:20:24 IST" name="configBM" finished-at="2025-10-17T16:20:53 IST" duration-ms="29322" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="downloadRecordsTest()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:20:53 IST" name="downloadRecordsTest" finished-at="2025-10-17T16:21:36 IST" duration-ms="43206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadRecordsTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:21:36 IST" name="configAM" finished-at="2025-10-17T16:21:37 IST" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.adalo.app.appdatabasetest.AppDataBaseTest@5e5d171f]" started-at="2025-10-17T16:21:37 IST" name="configAC" finished-at="2025-10-17T16:21:37 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.adalo.app.appdatabasetest.AppDataBaseTest -->
+      <class name="com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:14:47 IST" name="configBC" finished-at="2025-10-17T16:15:18 IST" duration-ms="30524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:15:18 IST" name="configBM" finished-at="2025-10-17T16:15:48 IST" duration-ms="30198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createAndDeleteAppTest()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:15:48 IST" name="createAndDeleteAppTest" finished-at="2025-10-17T16:16:24 IST" duration-ms="36599" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createAndDeleteAppTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:16:24 IST" name="configAM" finished-at="2025-10-17T16:16:25 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:16:25 IST" name="configBM" finished-at="2025-10-17T16:16:46 IST" duration-ms="21673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="deleteAppNTest()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:16:46 IST" name="deleteAppNTest" finished-at="2025-10-17T16:16:54 IST" duration-ms="7421" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAppNTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:16:54 IST" name="configAM" finished-at="2025-10-17T16:16:54 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest@b2c9a9c]" started-at="2025-10-17T16:16:54 IST" name="configAC" finished-at="2025-10-17T16:16:54 IST" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.adalo.app.appcreatedeletetest.AppCreateAndDeleteTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
